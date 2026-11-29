@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>தண்ணீர் குரல் · Thanni Kural</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><div class="brand">தண்ணீர் குரல் <small>THANNI KURAL</small></div><span>குமாரபாளையம்</span></header>
+<section class="intro">
+<h1>தண்ணீர் வரவில்லையா?</h1>
+<p>தமிழில் சொல்லுங்கள். பகிரக்கூடிய புகாரைத் தயார் செய்யுங்கள்.</p>
+</section>
+<section class="card" aria-labelledby="question">
+<p id="step">புகார் விவரம்</p>
+<h2 id="question">எந்தத் தெருவில் தண்ணீர் வரவில்லை?</h2>
+<div class="actions">
+<button id="mic" type="button">🎙 பேசுங்கள்</button>
+<button id="hear" type="button" class="secondary">கேளுங்கள்</button>
+</div>
+<p id="status" role="status"></p>
+<form id="answer">
+<label for="transcript">நீங்கள் சொன்னது</label>
+<input id="transcript" maxlength="180" autocomplete="off" placeholder="எ.கா. மேட்டுத் தெரு">
+<button type="submit" class="secondary">தொடரவும்</button>
+</form>
+<aside id="details" hidden>
+<dl>
+<dt>தெரு</dt><dd id="street"></dd>
+<dt>எதிர்பார்த்த நாள், நேரம்</dt><dd id="expected"></dd>
+</dl>
+<div class="actions">
+<button id="edit-street" type="button" class="secondary">தெருவை மாற்று</button>
+<button id="edit-expected" type="button" class="secondary">நேரத்தை மாற்று</button>
+<button id="confirm" type="button">புகார் தயார் செய்</button>
+</div>
+</aside>
+</section>
+<section class="card" id="result" hidden>
+<h2 tabindex="-1">புகார் தயார்</h2>
+<p id="complaint"></p>
+<div class="actions">
+<button id="copy" type="button">நகலெடு</button>
+<button id="share" type="button" class="secondary">பகிர்</button>
+<button id="reset" type="button" class="secondary">புதிய புகார்</button>
+</div>
+<p id="result-status" role="status"></p>
+</section>
+<footer>முன்மாதிரி · புகார் தானாக அனுப்பப்படாது.</footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+services:
+  thanni-kural:
+    build: .
+    ports:
+      - "3000:3000"

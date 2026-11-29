@@ -1,0 +1,27 @@
+name: Verify Docker startup
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Start from a fresh checkout
+        run: docker compose up -d
+      - name: Verify the app and speech modules are served
+        run: |
+          curl --fail --silent --show-error --retry 15 --retry-connrefused http://localhost:3000/ | cmp index.html -
+          for path in app.js flow.mjs streets.mjs street-match.mjs; do
+            curl --fail --silent --show-error "http://localhost:3000/$path" | cmp "$path" -
+          done
+      - name: Print container logs
+        if: failure()
+        run: docker compose logs

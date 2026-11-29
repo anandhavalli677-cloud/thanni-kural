@@ -1,0 +1,16 @@
+export const streets = [
+  { name: 'அய்யம்பாளையம் தெரு 1', aliases: ['அய்யம்பாளையம் முதல் தெரு', 'Ayyampalayam Street 1'] },
+  { name: 'அய்யம்பாளையம் தெரு 2', aliases: ['அய்யம்பாளையம் இரண்டாவது தெரு', 'Ayyampalayam Street 2'] },
+  { name: 'இளங்கோ தெரு', aliases: ['Elango Street'] },
+  { name: 'எடப்பாடி சாலை', aliases: ['இடைப்பாடி சாலை', 'எடப்பாடி ரோடு', 'Edappadi Road', 'Edappady Road'] },
+  { name: 'ஏரி தெரு', aliases: ['Eri Street'] },
+  { name: 'கலைமகள் தெரு', aliases: ['Kalaimagal Street'] },
+  { name: 'கலைவாணி தெரு', aliases: ['Kalaivani Street'] },
+  { name: 'காந்தியடிகள் தெரு', aliases: ['Gandhiyadigal Street'] },
+  { name: 'சேலம் மெயின் ரோடு', aliases: ['சேலம் பிரதான சாலை', 'Salem Main Road'] },
+  { name: 'பாரதி தெரு', aliases: ['Bharathi Street'] },
+  { name: 'பாரதிதாசன் தெரு', aliases: ['Bharathidasan Street'] },
+  { name: 'மக்கான் தெரு', aliases: ['Makkan Street'] },
+  { name: 'மேட்டுக்காடு வடக்கு தெரு', aliases: ['மேட்டுகாடு வடக்கு தெரு', 'Mettukadu North Street'] },
+  { name: 'மேட்டுக்காடு மேற்கு தெரு', aliases: ['மேட்டுகாடு மேற்கு தெரு', 'Mettukadu West Street'] },
+];

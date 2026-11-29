@@ -26,6 +26,19 @@
 <input id="transcript" maxlength="180" autocomplete="off" placeholder="எ.கா. மேட்டுத் தெரு">
 <button type="submit" class="secondary">தொடரவும்</button>
 </form>
+<section id="street-matches" aria-labelledby="street-match-label" hidden>
+<h3 id="street-match-label">உங்கள் தெரு எது?</h3>
+<div id="street-match-options" class="actions"></div>
+</section>
+<details id="street-directory">
+<summary>பட்டியலில் இருந்து தெருவைத் தேர்ந்தெடுக்கவும்</summary>
+<div class="street-picker">
+<label for="street-select">குமாரபாளையம் தெருக்கள்</label>
+<select id="street-select"><option value="">தெருவைத் தேர்ந்தெடுக்கவும்</option></select>
+<button id="use-street" type="button" class="secondary" disabled>இந்தத் தெருவைப் பயன்படுத்து</button>
+</div>
+<p>உங்கள் தெரு பட்டியலில் இல்லை என்றால் மேலே சொல்லலாம் அல்லது உள்ளிடலாம்.</p>
+</details>
 <aside id="details" hidden>
 <dl>
 <dt>தெரு</dt><dd id="street"></dd>
@@ -45,6 +58,14 @@
 <button id="copy" type="button">நகலெடு</button>
 <button id="share" type="button" class="secondary">பகிர்</button>
 <button id="reset" type="button" class="secondary">புதிய புகார்</button>
+</div>
+<div class="handoff">
+<h3>குடிநீர் புகாரைப் பதிவு செய்ய</h3>
+<p>புகாரை நகலெடுத்து புனல் தளத்தில் சேர்க்கலாம். கிடைக்கும் புகார் எண்ணை வைத்திருந்து அதன் நிலையைப் பார்க்கலாம்.</p>
+<div class="actions">
+<a href="https://punal.tn.gov.in/grievance/" target="_blank" rel="noopener">புனல் புகார் தளம்</a>
+<a href="tel:1916">1916 அழைக்கவும்</a>
+</div>
 </div>
 <p id="result-status" role="status"></p>
 </section>

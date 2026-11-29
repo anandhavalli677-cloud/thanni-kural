@@ -1,11 +1,22 @@
-# Round 2 demo recording guide
+# Round 2 microphone check and walkthrough
 
-Target length: 75–90 seconds. Record the actual app in a browser that recognises Tamil, or use real Wispr Flow dictation in the transcript field and identify it on camera.
+Use the same Chrome device, microphone and connection that you will use for the video. Allow microphone access and say each street and time out loud. Record the raw transcript, whether the correct street was offered, and whether the time in the draft is correct. Stop at the draft for these test cases.
 
-1. Open the home screen. Say: “When water does not arrive in Komarapalayam, residents may have to call several people to report it. Thanni Kural lets them prepare a complaint by speaking Tamil.”
-2. Start the microphone, say “மேட்டுத் தெரு”, check the recognised street and continue. Start it again and say “இன்று காலை ஒன்பது மணி”. Check the recognised time and continue.
-3. Show the review screen. Demonstrate correcting the street to “பள்ளித் தெரு” while keeping the time. On the review screen, say “சரி” or show the confirmation action used.
-4. Show the generated complaint and copy it. Say: “The resident can share this through their reporting channel. This prototype prepares the complaint. We would confirm the ward’s reporting channel before a live pilot.”
-5. End with: “Our first pilot would invite about 50 households across two streets and measure whether they can prepare a correct complaint in two minutes or less.”
+| Attempt | Street to say | Time to say | Transcript or correction needed |
+|---|---|---|---|
+| 1 | கலைவாணி தெரு | இன்று காலை ஏழு மணி | Pending |
+| 2 | கலைமகள் தெரு | நேற்று மாலை ஆறு மணி | Pending |
+| 3 | அய்யம்பாளையம் முதல் தெரு | இன்று காலை ஒன்பது மணி | Pending |
+| 4 | அய்யம்பாளையம் இரண்டாவது தெரு | இன்று மதியம் பன்னிரண்டு மணி | Pending |
+| 5 | காந்தியடிகள் தெரு | நேற்று காலை எட்டு மணி | Pending |
+| 6 | எடப்பாடி ரோடு | இன்று மாலை ஐந்து மணி | Pending |
+| 7 | சேலம் மெயின் ரோடு | நேற்று மாலை ஏழரை மணி | Pending |
+| 8 | பாரதிதாசன் தெரு | இன்று காலை ஆறரை மணி | Pending |
+| 9 | மக்கான் தெரு | இன்று காலை பத்து மணி | Pending |
+| 10 | மேட்டுக்காடு வடக்கு தெரு | நேற்று மாலை நான்கு மணி | Pending |
 
-Publish the recorded demo as public or unlisted on YouTube and verify the URL opens without signing in.
+Also try “அய்யம்பாளையம் தெரு” without the number. Select the street if both options appear. Deny microphone permission in a separate browser profile and check that selecting a street and typing the time still generates a draft.
+
+## Public video
+
+After the live check, record one complete flow. Speak the street and time, show the confirmation or correction, then show the draft and the official PUNAL reporting link. Choose a scenario that worked on the recording device. Upload the walkthrough as **public** on YouTube and verify that the link opens signed out.
